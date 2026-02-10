@@ -1,0 +1,24 @@
+{
+  "name": "project1-ec2-jenkins-app",
+  "version": "1.0.0",
+  "description": "Express.js API deployed via Jenkins CI/CD to EC2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "jest --verbose --forceExit",
+    "lint": "eslint src/ server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/test/**/*.test.js"]
+  }
+}
