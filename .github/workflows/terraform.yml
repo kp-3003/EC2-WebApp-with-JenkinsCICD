@@ -3,10 +3,10 @@ name: Terraform Validation
 on:
   push:
     branches: [main]
-    paths: ['terraform/**']
+    paths: ['terraform/**', 'app/**']
   pull_request:
     branches: [main]
-    paths: ['terraform/**']
+    paths: ['terraform/**', 'app/**']
 
 permissions:
   contents: read
